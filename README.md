@@ -44,9 +44,9 @@ roda de verdade na máquina de alguém — com performance, acessibilidade e aca
 
 <br />
 
-- **Scalpel** — consolidando o antigo `cmmg-calendar` e o `mvp-estetoscopio` numa plataforma única.
-- **AiOverviewControl** — evoluindo o widget de telemetria de IA para o DankMaterialShell.
-- **Ioruba** — mixer de áudio físico com Tauri 2 + Arduino, empacotado para Homebrew e Scoop.
+- **WingDrive** — gerenciador de arquivos local-first com daemon em Rust, app Tauri e sync P2P (v3.16).
+- **Bitter Browser** — navegador nativo para Linux com servidor MCP para agentes de IA (v0.9.2).
+- **StreamWorks** — player de IPTV local-first, com OpenSSF Scorecard e selo Best Practices.
 
 </details>
 
@@ -54,35 +54,36 @@ roda de verdade na máquina de alguém — com performance, acessibilidade e aca
 
 ## 🚀 Projetos em destaque
 
-### 🩺 Scalpel — plataforma unificada de saúde
+### 🗂️ WingDrive — todos os seus discos, num gerenciador de arquivos rápido
 
-> Hub de apps para estudantes e profissionais de medicina: dashboard, login único,
-> calendário acadêmico e flashcards com repetição espaçada (SM-2), tudo sob o mesmo domínio.
+> Junta discos locais, HDs externos e volumes em nuvem numa biblioteca só, sem mover os arquivos,
+> e busca em todos de uma vez. Um daemon em Rust é o dono do índice; app desktop em Tauri, CLI, servidor web e
+> sincronização peer-to-peer são clientes dele. Sem conta, sem telemetria, sem servidor central.
 >
-> **O que mudou:** `cmmg-calendar` e `mvp-estetoscopio` foram **descontinuados como repositórios
-> isolados** e migraram para o Scalpel. Os repositórios antigos ficam arquivados apenas como histórico.
->
-> `Next.js` · `React` · `TypeScript` · `Vite` · `PHP 8.3` · `SQLite` · `monorepo`
+> `Rust` · `Tauri` · `SQLite FTS5` · `Iroh/QUIC` · `React` · [wingdrive.org](https://wingdrive.org)
 
 <br />
 
 | Projeto | O que é | Stack |
 | :-- | :-- | :-- |
-| 🧠 **[AiOverviewControl](https://github.com/bernardopg/AiOverviewControl)** | Painel de consumo e saúde de múltiplos provedores de IA direto na barra do DankMaterialShell. | QML · Quickshell · Qt · APIs REST |
-| 🎛️ **[Ioruba](https://github.com/bernardopg/ioruba)** | Mixer de áudio de mesa: hardware Arduino controlando volume por aplicação no Linux. | Tauri 2 · Rust · React · TypeScript · PipeWire |
-| 🔄 **[full-upgrade](https://github.com/bernardopg/full-upgrade)** | Orquestrador modular de atualização do Arch: pacman/AUR, Flatpak, Docker, firmware e auditoria. | Shell · Arch Linux · systemd |
-| 🛡️ **[dms-adguard-vpn-plugin](https://github.com/bernardopg/dms-adguard-vpn-plugin)** | Controle, configuração e monitoramento do AdGuard VPN sem sair do desktop. | QML · Quickshell · JavaScript |
-| 🏆 **[LASCMMG](https://github.com/bernardopg/LASCMMG)** | Gestão de torneios em tempo real com placar ao vivo, autenticação e uso offline. | React · Node.js · Socket.IO · Redis · PWA |
-| 🩻 **[doctoralia-scrapper](https://github.com/bernardopg/doctoralia-scrapper)** | Coleta de avaliações, geração de respostas e alertas operacionais para clínicas. | Python · FastAPI · Selenium · Telegram Bot |
-| 💼 **[BeBitter](https://github.com/bernardopg/BeBitter)** | Meu portfólio bilíngue: conteúdo versionado, orçamento de performance e SEO técnico. | React 19 · TypeScript · Vite · Tailwind 4 · Vitest |
+| 🌐 **[Bitter Browser](https://github.com/bernardopg/bitter-browser)** | Navegador nativo para o desktop Linux, com servidor MCP para agentes de IA navegarem num perfil separado. | Rust · GTK 4 · libadwaita · WebKitGTK · MCP |
+| 🎛️ **[Ioruba](https://github.com/bernardopg/ioruba)** | Mixer de áudio físico: knobs num Arduino controlam volume geral, por aplicativo e do microfone. Linux, Windows e macOS. | Tauri 2 · Rust · React · TypeScript · Arduino |
+| 🧠 **[AiOverviewControl](https://github.com/bernardopg/AiOverviewControl)** | Consumo, cota e saúde de 50+ provedores de IA direto na barra do DankMaterialShell. | QML · Quickshell · Qt · APIs REST |
+| 📺 **[StreamWorks](https://github.com/bernardopg/streamworks)** | IPTV local-first: junta listas, valida cada canal e toca só o que funciona, no desktop, PWA e Android/TV. | Python · Electron · PWA · Android TV |
+| 🩻 **[doctoralia-scrapper](https://github.com/bernardopg/doctoralia-scrapper)** | Da avaliação do paciente à resposta revisada por uma pessoa, com relatórios no Telegram. Publicado no PyPI. | Python · FastAPI · Redis/RQ · Selenium · n8n |
+| 🔄 **[full-upgrade](https://github.com/bernardopg/full-upgrade)** | Orquestrador de upgrade do Arch: pacman/AUR, Flatpak, Docker, toolchains, firmware e auditorias. No AUR. | Bash · Arch Linux · systemd |
+| 🏆 **[LASCMMG](https://github.com/bernardopg/LASCMMG)** | Gestão de torneios em tempo real com chaveamento automático, placar ao vivo e uso offline. | React · Node.js · Socket.IO · Redis · PWA |
+| 💼 **[BeBitter](https://github.com/bernardopg/BeBitter)** | Meu portfólio bilíngue: páginas pré-renderizadas, orçamento de performance e SEO técnico. | React 19 · TypeScript · Vite · Tailwind 4 · Vitest |
 
 <sub>
 Também mantenho:
+<a href="https://github.com/bernardopg/dms-adguard-vpn-plugin">dms-adguard-vpn-plugin</a> ·
 <a href="https://github.com/bernardopg/color-picker-dms">color-picker-dms</a> ·
-<a href="https://github.com/bernardopg/wingdrive">wingdrive</a> ·
-<a href="https://github.com/bernardopg/AutoJoin-for-SteamGifts">AutoJoin-for-SteamGifts</a> ·
+<a href="https://github.com/bernardopg/GiftPilot">GiftPilot</a> ·
 <a href="https://github.com/bernardopg/zshrc-config">zshrc-config</a> ·
 <a href="https://github.com/bernardopg/mymediaplayer">mymediaplayer</a>
+<br />
+O <code>cmmg-calendar</code> e o <code>mvp-estetoscopio</code> foram arquivados e seguem no Scalpel, plataforma de saúde ainda privada.
 </sub>
 
 ---
